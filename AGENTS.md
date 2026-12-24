@@ -1,0 +1,2 @@
+Read STATE.md, TASKS.md and DECISIONS.md first. Update them after verified milestones.
+Use native Windows PowerShell, pathlib, .venv and npm.cmd. Preserve private .data and .env. Target 8 GB VRAM, 16 GB RAM. One local generation at a time. Never send private data to external models. Enforce membership and clone ownership before retrieval. Require consent and explicit learning approval. No autonomous external actions. Use typed validation, incremental migrations, Ruff, strict TS and scripts/test.ps1. Report measurements separately from estimates.
